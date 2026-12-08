@@ -1,5 +1,9 @@
 # 2-3 Minute Demo Guide
 
+https://drive.google.com/file/d/1yLnWyA_R4yDzwNlKOS2hRs-M8qXZLGfd/view?usp=sharing 
+
+this is the link that can show how my project works via google drive
+
 1. Show the home page and explain the roles.
 2. Open Contact and show the direct email and WhatsApp options.
 3. Register a customer account, log in, and show the customer dashboard.
