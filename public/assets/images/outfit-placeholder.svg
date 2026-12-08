@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 800" role="img" aria-labelledby="title">
+  <title id="title">Outfit photo unavailable</title>
+  <rect width="640" height="800" fill="#e4ede6"/>
+  <path d="M259 146c20-18 37-27 61-27s42 9 61 27l52 49 87 61-42 71-62-35 22 367H202l22-367-62 35-42-71 87-61z" fill="#c9b894"/>
+  <path d="M277 133c5 32 19 50 43 50s38-18 43-50" fill="none" stroke="#214f40" stroke-width="14" stroke-linecap="round"/>
+  <path d="M203 659h234" stroke="#214f40" stroke-width="12" stroke-linecap="round" opacity=".6"/>
+</svg>
